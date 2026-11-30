@@ -332,15 +332,6 @@ dialog::backdrop{background:#000d}
 .nux-team-label h3 { margin: 0; font-size: clamp(24px, 3.2vw, 46px); line-height: 1.05; }
 .nux-team-label p { margin-top: 6px; color: #fff4da; }
 .nux-team-label .nux-team-example { color: var(--nux-yellow); margin: 0 0 7px; font-size: 12px; }
-.nux-team-contact {
-  display: table;
-  margin: 23px auto 0;
-  padding: 11px 24px;
-  border-radius: 999px;
-  background: var(--nux-yellow);
-  color: #211905;
-  font-weight: 750;
-}
 @media (max-width: 550px) {
   .nux-team-grid { grid-template-columns: 1fr; }
   .nux-team-card { aspect-ratio: 1; background-color: #090704; }
