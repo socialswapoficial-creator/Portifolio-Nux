@@ -55,7 +55,7 @@ dialog::backdrop{background:#000d}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
 
-.cover { min-height: 100svh; border-bottom: 0; background: linear-gradient(180deg, var(--section-black), #070605 150px); }
+.cover { min-height: 100svh; border-bottom: 0; background: radial-gradient(ellipse at 6% 25%, #916600 0%, #604300 29%, transparent 73%), var(--section-black); }
 
 .page-backdrop {
   position: fixed;
@@ -230,8 +230,7 @@ dialog::backdrop{background:#000d}
 .site-panel {
   min-height: 0;
   padding-bottom: clamp(46px, 8vw, 112px);
-  background: radial-gradient(ellipse 70% 49% at 65% 56%,
-    #9a6c146b 0%, #60400b48 32%, transparent 78%), #0d0b08;
+  background: var(--section-black);
 }
 .site-panel .case-link {
   margin-top: 22px;
@@ -284,7 +283,7 @@ dialog::backdrop{background:#000d}
 }
 
 .nux-team {
-  background: radial-gradient(ellipse at 50% 12%, #372908, transparent 68%), var(--section-black);
+  background: var(--section-black);
   padding: clamp(36px, 7vw, 90px) 6vw;
 }
 .nux-team > h2 {
