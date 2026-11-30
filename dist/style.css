@@ -132,7 +132,7 @@ dialog::backdrop{background:#000d}
   .nux-hero-logo { font-size: 28px; }
   .nux-hero-header nav { gap: 10px; font-size: 13px; }
   .nux-hero-contact { padding: 7px 10px; gap: 5px; }
-  .nux-hero-art img { object-position: center top; }
+  .nux-hero-art img { object-position: center 30%; }
   .nux-hero::after { background: linear-gradient(0deg,#100b0bef 3%,#100b0b45 58%,#11090980 100%); }
   .nux-hero-copy h1 { font-size: clamp(44px,11vw,73px); }
   .nux-hero-copy p { margin-top: 15px; }
