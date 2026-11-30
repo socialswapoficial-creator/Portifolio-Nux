@@ -344,6 +344,11 @@ dialog::backdrop{background:#000d}
 }
 @media (max-width: 550px) {
   .nux-team-grid { grid-template-columns: 1fr; }
+  .nux-team-card:not(.nux-team-pedro) { aspect-ratio: 1; background-color: #090704; }
+  .nux-team-card:not(.nux-team-pedro)::before {
+    inset: 8px 9% 0;
+    mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent);
+  }
 }
 
 /* Shift the lighting toward NUX yellow while keeping the original photography. */
