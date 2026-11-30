@@ -315,11 +315,7 @@ dialog::backdrop{background:#000d}
   z-index: -2;
   inset: 0;
   content: "";
-  background:
-    radial-gradient(ellipse 67% 74% at 49% 29%,
-      transparent 31%, #f7a90082 47%, #9b610065 65%, transparent 96%) center / 100% 100% no-repeat,
-    url('assets/nux-team-studio.webp') var(--portrait-position, center) top / 300% auto no-repeat;
-  background-blend-mode: screen, normal;
+  background: url('assets/nux-team-studio.webp') var(--portrait-position, center) top / 300% auto no-repeat;
 }
 .nux-team-pedro::before {
   background: url('assets/por-tras-da-nux-mobile.webp') center top / 100% auto no-repeat;
