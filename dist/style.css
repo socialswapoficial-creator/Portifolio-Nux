@@ -231,7 +231,6 @@ dialog::backdrop{background:#000d}
   min-height: 0;
   padding-bottom: clamp(46px, 8vw, 112px);
   background:
-    url('assets/textura-sites.png') repeat,
     radial-gradient(ellipse at 7% 12%, #b78609 0%, #705000 26%, transparent 66%),
     linear-gradient(118deg, #352500 0%, #1d1608 49%, var(--section-black) 100%);
 }
