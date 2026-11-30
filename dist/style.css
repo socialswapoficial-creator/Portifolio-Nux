@@ -230,9 +230,8 @@ dialog::backdrop{background:#000d}
 .site-panel {
   min-height: 0;
   padding-bottom: clamp(46px, 8vw, 112px);
-  background:
-    radial-gradient(ellipse at 7% 12%, #b78609 0%, #705000 26%, transparent 66%),
-    linear-gradient(118deg, #352500 0%, #1d1608 49%, var(--section-black) 100%);
+  background: radial-gradient(ellipse 70% 49% at 65% 56%,
+    #9a6c146b 0%, #60400b48 32%, transparent 78%), #0d0b08;
 }
 .site-panel .case-link {
   margin-top: 22px;
@@ -249,10 +248,10 @@ dialog::backdrop{background:#000d}
   aspect-ratio: 1.38;
   overflow: hidden;
   padding: 0;
-  border: 1px solid #f8dc6452;
+  border: 1px solid #edc85a62;
   border-radius: clamp(10px, 2vw, 26px);
   background: #141109;
-  box-shadow: 0 12px 24px #0009;
+  box-shadow: 0 0 20px #dfa72a20, 0 12px 24px #0009;
   transition: filter .2s;
 }
 .site-preview:hover { filter: brightness(1.17); }
