@@ -36,12 +36,12 @@ h1,h2{font-weight:500;line-height:.88;letter-spacing:-.047em}
 .footer{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;padding:20px 4.6vw;background:#07070770;font-size:13px}
 .footer .brand{font-size:26px}
 .footer a:hover{color:var(--nux-yellow)}
-dialog{padding:0;border:1px solid #28415a;border-radius:9px;width:max-content;max-width:calc(100% - 28px);max-height:calc(100% - 28px);background:#08182a;color:var(--ink)}
+dialog{padding:0;border:1px solid var(--nux-yellow);border-radius:9px;width:max-content;max-width:calc(100% - 28px);max-height:calc(100% - 28px);background:#171308;color:var(--ink)}
 dialog::backdrop{background:#000d}
 .viewer{position:relative;padding:10px}
 .viewer img{width:auto;max-width:100%;max-height:calc(100dvh - 105px);margin:auto;border-radius:5px}
 .viewer p{padding:9px 6px 1px}
-.close{position:absolute;top:17px;right:17px;width:44px;height:44px;border:1px solid #ffffff70;background:#020817e8;border-radius:50%;font-size:28px;line-height:1}
+.close{position:absolute;top:17px;right:17px;width:44px;height:44px;border:1px solid #ffffff70;background:#141007ed;border-radius:50%;font-size:28px;line-height:1}
 @media(max-width:650px){
  .panel{min-height:0}
  .brand{font-size:22px}
@@ -332,13 +332,14 @@ dialog::backdrop{background:#000d}
   inset: 0;
   content: "";
   pointer-events: none;
-  backdrop-filter: hue-rotate(18deg);
-  mask-image: linear-gradient(90deg, #000 40%, transparent 59%);
+  -webkit-backdrop-filter: hue-rotate(30deg);
+  backdrop-filter: hue-rotate(30deg);
+  mask-image: linear-gradient(90deg, #000 43%, transparent 59%, transparent 88%, #000 98%);
 }
 
 @media (max-width: 720px) {
   .nux-founder-art::after {
-    mask-image: linear-gradient(90deg, #000 8%, transparent 30%);
+    mask-image: radial-gradient(ellipse 36% 24% at 50% 21%, transparent 69%, #000 100%);
   }
 }
 @media (max-width: 700px) {
