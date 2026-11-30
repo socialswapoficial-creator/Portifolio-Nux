@@ -1,4 +1,4 @@
-:root{color-scheme:dark;--deep:#020a17;--ink:#f4f7fd;--orange:#ff8738}
+:root{color-scheme:dark;--deep:#020a17;--ink:#f4f7fd;--nux-yellow:#ffd400}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{isolation:isolate;margin:0;background:var(--deep);color:var(--ink);font:16px/1.4 'Avenir Next','Helvetica Neue',Arial,sans-serif}
@@ -7,8 +7,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 img{display:block;width:100%}
 h1,h2,p{margin:0}
 h1,h2{font-weight:500;line-height:.88;letter-spacing:-.047em}
-:focus-visible{outline:2px solid var(--orange);outline-offset:4px}
-.skip{position:absolute;z-index:10;left:12px;top:0;padding:10px;background:var(--orange);color:#10121b;transform:translateY(-120%)}
+:focus-visible{outline:2px solid var(--nux-yellow);outline-offset:4px}
+.skip{position:absolute;z-index:10;left:12px;top:0;padding:10px;background:var(--nux-yellow);color:#10121b;transform:translateY(-120%)}
 .skip:focus{transform:none}
 .panel{container-type:inline-size;position:relative;isolation:isolate;overflow:hidden;min-height:66.15vw;border-bottom:1px solid #214360}
 .brand{font-weight:500;font-size:3.5cqw;line-height:.9;letter-spacing:-.055em;display:flex;flex-direction:column;align-items:flex-end}
@@ -32,10 +32,10 @@ h1,h2{font-weight:500;line-height:.88;letter-spacing:-.047em}
 
 
 
-.case-link{display:inline-block;font-size:1.38cqw;border-bottom:1px solid var(--orange);padding-bottom:.15em;color:var(--orange)}
+.case-link{display:inline-block;font-size:1.38cqw;border-bottom:1px solid var(--nux-yellow);padding-bottom:.15em;color:var(--nux-yellow)}
 .footer{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;padding:20px 4.6vw;background:#07070770;font-size:13px}
 .footer .brand{font-size:26px}
-.footer a:hover{color:var(--orange)}
+.footer a:hover{color:var(--nux-yellow)}
 dialog{padding:0;border:1px solid #28415a;border-radius:9px;width:max-content;max-width:calc(100% - 28px);max-height:calc(100% - 28px);background:#08182a;color:var(--ink)}
 dialog::backdrop{background:#000d}
 .viewer{position:relative;padding:10px}
@@ -94,7 +94,7 @@ dialog::backdrop{background:#000d}
   padding: 28px clamp(24px,7vw,120px) clamp(46px,8vw,112px);
   overflow: hidden;
   border-radius: 0 0 clamp(28px,5vw,70px) clamp(28px,5vw,70px);
-  background: #24110e;
+  background: #211b09;
 }
 .nux-hero-art, .nux-hero::after {
   position: absolute;
@@ -141,15 +141,15 @@ dialog::backdrop{background:#000d}
 
 .nux-hero { justify-content: flex-start; }
 .nux-hero-header nav { font-size: clamp(14px, 1.2vw, 18px); }
-.nux-hero-contact { background: #fff7ee; color: #201009; padding: 5px 6px 5px 18px; font-weight: 700; }
+.nux-hero-contact { background: #fffaf0; color: #201009; padding: 5px 6px 5px 18px; font-weight: 700; }
 .nux-hero-contact span {
   display: grid;
   place-items: center;
   width: 33px;
   height: 33px;
   border-radius: 50%;
-  background: var(--orange);
-  color: #24100a;
+  background: var(--nux-yellow);
+  color: #211905;
 }
 .nux-hero-copy {
   flex: 1;
@@ -163,12 +163,12 @@ dialog::backdrop{background:#000d}
 .nux-hero-copy .nux-hero-intro p { margin: 0 0 .65em; font-size: clamp(22px, 2.5vw, 38px); font-weight: 650; }
 .nux-hero-copy h1 { font-size: clamp(56px, 8.2vw, 125px); }
 .nux-hero-about h2 { font-size: clamp(22px, 2.35vw, 35px); line-height: 1.16; letter-spacing: -.025em; font-weight: 650; }
-.nux-hero-copy .nux-hero-about p { margin-top: 13px; font-size: clamp(15px, 1.35vw, 19px); color: #fff0e4; }
+.nux-hero-copy .nux-hero-about p { margin-top: 13px; font-size: clamp(15px, 1.35vw, 19px); color: #fff6df; }
 
 .cover, .site-panel { text-align: center; }
 .cover-title { margin: clamp(40px, 5.9vw, 90px) auto 0; }
 .cover-title strong, .cover-title span { display: block; }
-.cover-title strong { color: var(--orange); font-size: clamp(44px, 8.6vw, 122px); font-weight: 790; }
+.cover-title strong { color: var(--nux-yellow); font-size: clamp(44px, 8.6vw, 122px); font-weight: 790; }
 .cover-title span { margin-top: 9px; font-size: clamp(28px, 5.4vw, 76px); font-weight: 550; }
 .strip { position: relative; width: min(90%, 1100px); aspect-ratio: 1.94; isolation: isolate; margin: 26px auto 28px; }
 .piece {
@@ -233,16 +233,16 @@ dialog::backdrop{background:#000d}
   padding-bottom: clamp(46px, 8vw, 112px);
   background:
     url('assets/textura-sites.png') repeat,
-    radial-gradient(ellipse at 16% 7%, #a43913, transparent 64%),
-    linear-gradient(125deg, #752308 0%, #57200f 52%, #170e0d 100%);
+    radial-gradient(ellipse at 16% 7%, #725400, transparent 64%),
+    linear-gradient(125deg, #493800 0%, #302600 52%, #100e09 100%);
 }
 .site-panel .case-link {
   margin-top: 22px;
   border: 0;
   border-radius: 99px;
   padding: 9px 18px;
-  color: #241008;
-  background: var(--orange);
+  color: #211905;
+  background: var(--nux-yellow);
   font-weight: 700;
 }
 .site-preview {
@@ -251,9 +251,9 @@ dialog::backdrop{background:#000d}
   aspect-ratio: 1.38;
   overflow: hidden;
   padding: 0;
-  border: 1px solid #ffb28560;
+  border: 1px solid #f8dc6452;
   border-radius: clamp(10px, 2vw, 26px);
-  background: #170c09;
+  background: #141109;
   box-shadow: 0 12px 24px #0009;
   transition: filter .2s;
 }
@@ -288,7 +288,7 @@ dialog::backdrop{background:#000d}
 
 .nux-founder {
   position: relative;
-  background: #1b0e0a;
+  background: #171308;
 }
 .nux-founder-art { display: block; }
 .nux-founder-art img { width: 100%; height: auto; }
@@ -308,13 +308,41 @@ dialog::backdrop{background:#000d}
   min-height: 44px;
   padding: 9px clamp(19px, 2.5vw, 36px);
   border-radius: 999px;
-  background: var(--orange);
-  color: #241008;
+  background: var(--nux-yellow);
+  color: #211905;
   font-weight: 750;
   font-size: clamp(15px, 1.45vw, 23px);
 }
-.nux-founder-cta:hover { background: #ffab75; }
+.nux-founder-cta:hover { background: #ffe35a; }
 
 @media (max-width: 720px) {
   .nux-founder-cta { top: 90%; left: 11.6%; }
+}
+
+/* Shift the lighting toward NUX yellow while keeping the original photography. */
+.nux-hero-art img { filter: hue-rotate(23deg); }
+.nux-hero::after {
+  background: linear-gradient(90deg, #15110385, transparent 80%),
+              linear-gradient(0deg, #0e0d09f0, transparent 72%);
+}
+.page-backdrop { filter: hue-rotate(23deg); }
+.nux-founder-art { position: relative; }
+.nux-founder-art::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+  pointer-events: none;
+  backdrop-filter: hue-rotate(18deg);
+  mask-image: linear-gradient(90deg, #000 40%, transparent 59%);
+}
+
+@media (max-width: 720px) {
+  .nux-founder-art::after {
+    mask-image: linear-gradient(90deg, #000 8%, transparent 30%);
+  }
+}
+@media (max-width: 700px) {
+  .nux-hero::after {
+    background: linear-gradient(0deg, #0e0d09ef 3%, #0e0d0945 58%, #0e0d0980 100%);
+  }
 }
