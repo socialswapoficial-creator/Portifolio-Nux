@@ -318,7 +318,7 @@ dialog::backdrop{background:#000d}
   background: url('assets/nux-team-studio.webp') var(--portrait-position, center) top / 300% auto no-repeat;
 }
 .nux-team-pedro::before {
-  background: url('assets/por-tras-da-nux-mobile.webp') center top / 100% auto no-repeat;
+  background: url('assets/nux-team-pedro.webp') center top / 100% auto no-repeat;
 }
 .nux-team-juliana { --portrait-position: left; }
 .nux-team-camila { --portrait-position: right; }
@@ -344,8 +344,8 @@ dialog::backdrop{background:#000d}
 }
 @media (max-width: 550px) {
   .nux-team-grid { grid-template-columns: 1fr; }
-  .nux-team-card:not(.nux-team-pedro) { aspect-ratio: 1; background-color: #090704; }
-  .nux-team-card:not(.nux-team-pedro)::before {
+  .nux-team-card { aspect-ratio: 1; background-color: #090704; }
+  .nux-team-card::before {
     inset: 8px 9% 0;
     mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent);
   }
