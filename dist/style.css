@@ -315,18 +315,17 @@ dialog::backdrop{background:#000d}
   z-index: -2;
   inset: 0;
   content: "";
-  background-image: url('assets/nux-team-studio.webp');
-  background-size: 300% auto;
-  background-repeat: no-repeat;
+  background:
+    radial-gradient(ellipse 67% 74% at 49% 29%,
+      transparent 31%, #f7a90082 47%, #9b610065 65%, transparent 96%) center / 100% 100% no-repeat,
+    url('assets/nux-team-studio.webp') var(--portrait-position, center) top / 300% auto no-repeat;
+  background-blend-mode: screen, normal;
 }
 .nux-team-pedro::before {
-  background-image: url('assets/por-tras-da-nux-mobile.webp');
-  background-size: 100% auto;
-  background-position: center top;
+  background: url('assets/por-tras-da-nux-mobile.webp') center top / 100% auto no-repeat;
 }
-.nux-team-juliana::before { background-position: left top; }
-.nux-team-maicon::before { background-position: center top; }
-.nux-team-camila::before { background-position: right top; }
+.nux-team-juliana { --portrait-position: left; }
+.nux-team-camila { --portrait-position: right; }
 .nux-team-card::after {
   position: absolute;
   inset: 0;
