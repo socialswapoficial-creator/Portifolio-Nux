@@ -132,7 +132,7 @@ dialog::backdrop{background:#000d}
   .nux-hero-logo { font-size: 28px; }
   .nux-hero-header nav { gap: 10px; font-size: 13px; }
   .nux-hero-contact { padding: 7px 10px; gap: 5px; }
-  .nux-hero-art img { object-position: center 30%; }
+  .nux-hero-art img { object-position: center top; }
   .nux-hero::after { background: linear-gradient(0deg,#100b0bef 3%,#100b0b45 58%,#11090980 100%); }
   .nux-hero-copy h1 { font-size: clamp(44px,11vw,73px); }
   .nux-hero-copy p { margin-top: 15px; }
@@ -283,37 +283,72 @@ dialog::backdrop{background:#000d}
   .site-preview { aspect-ratio: .9; }
 }
 
-.nux-founder {
+.nux-team {
+  background: radial-gradient(ellipse at 50% 12%, #372908, transparent 68%), var(--section-black);
+  padding: clamp(36px, 7vw, 90px) 6vw;
+}
+.nux-team > h2 {
+  max-width: 1040px;
+  margin: 0 auto 24px;
+  font-size: clamp(38px, 6vw, 76px);
+  font-weight: 780;
+}
+.nux-team-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 3px;
+  max-width: 1040px;
+  margin: auto;
+}
+.nux-team-card {
   position: relative;
-  background: #171308;
-}
-.nux-founder-art { display: block; }
-.nux-founder-art img { width: 100%; height: auto; }
-.nux-founder-copy {
-  position: absolute;
-  width: 1px;
-  height: 1px;
+  display: flex;
+  align-items: end;
+  min-height: 235px;
+  aspect-ratio: 1.23;
   overflow: hidden;
-  clip-path: inset(50%);
+  isolation: isolate;
+  background-color: #1e160a;
 }
-.nux-founder-cta {
+.nux-team-card::before {
   position: absolute;
-  top: 78%;
-  left: 7%;
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  padding: 9px clamp(19px, 2.5vw, 36px);
+  z-index: -2;
+  inset: 0;
+  content: "";
+  background-image: url('assets/nux-team-studio.webp');
+  background-size: 300% auto;
+  background-repeat: no-repeat;
+}
+.nux-team-pedro::before {
+  background-image: url('assets/por-tras-da-nux-mobile.webp');
+  background-size: 100% auto;
+  background-position: center top;
+}
+.nux-team-juliana::before { background-position: left top; }
+.nux-team-maicon::before { background-position: center top; }
+.nux-team-camila::before { background-position: right top; }
+.nux-team-card::after {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  content: "";
+  background: linear-gradient(to top, #090704 0%, #090704a8 26%, transparent 63%);
+}
+.nux-team-label { padding: clamp(14px, 3vw, 34px); }
+.nux-team-label h3 { margin: 0; font-size: clamp(24px, 3.2vw, 46px); line-height: 1.05; }
+.nux-team-label p { margin-top: 6px; color: #fff4da; }
+.nux-team-label .nux-team-example { color: var(--nux-yellow); margin: 0 0 7px; font-size: 12px; }
+.nux-team-contact {
+  display: table;
+  margin: 23px auto 0;
+  padding: 11px 24px;
   border-radius: 999px;
   background: var(--nux-yellow);
   color: #211905;
   font-weight: 750;
-  font-size: clamp(15px, 1.45vw, 23px);
 }
-.nux-founder-cta:hover { background: #ffe35a; }
-
-@media (max-width: 720px) {
-  .nux-founder-cta { top: 90%; left: 11.6%; }
+@media (max-width: 550px) {
+  .nux-team-grid { grid-template-columns: 1fr; }
 }
 
 /* Shift the lighting toward NUX yellow while keeping the original photography. */
