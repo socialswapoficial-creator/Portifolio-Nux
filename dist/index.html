@@ -102,5 +102,33 @@
 </main>
 <footer class="footer" id="contato"><a class="brand" href="#artes">NUX</a><a href="mailto:nuxempresa@gmail.com?subject=Quero%20uma%20pr%C3%A9via%20da%20NUX">Pedir uma prévia por e-mail</a><a href="#inicio">Voltar ao topo</a></footer>
 <dialog id="lightbox" aria-labelledby="image-caption"><div class="viewer"><button class="close" type="button" aria-label="Fechar imagem" autofocus>×</button><img alt=""><p id="image-caption"></p></div></dialog>
+<script>
+if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const observer = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      const card = entry.target;
+      card.classList.add('team-entered');
+      observer.unobserve(card);
+    }
+  }, { threshold: 0.18 });
+
+  for (const card of document.querySelectorAll('.nux-team-card')) {
+    const heading = card.querySelector('h3');
+    const name = heading.textContent;
+    heading.setAttribute('aria-label', name);
+    const letters = Array.from(name, (character, index) => {
+      const letter = document.createElement('span');
+      letter.textContent = character;
+      letter.setAttribute('aria-hidden', 'true');
+      letter.style.setProperty('--letter-delay', (index * 45) + 'ms');
+      return letter;
+    });
+    heading.replaceChildren(...letters);
+    card.classList.add('team-reveal');
+    observer.observe(card);
+  }
+}
+</script>
 </body>
 </html>

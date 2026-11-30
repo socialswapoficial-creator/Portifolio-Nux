@@ -374,3 +374,22 @@ dialog::backdrop{background:#000d}
   background: linear-gradient(to bottom, transparent, #0b0908ba 62%, var(--section-black) 96%);
 }
 .nux-hero-header, .nux-hero-copy { position: relative; z-index: 1; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .nux-team-card.team-reveal { --portrait-entry: -36px; }
+  .nux-team-card.team-reveal:nth-child(even) { --portrait-entry: 36px; }
+  .nux-team-card.team-reveal::before {
+    opacity: 0;
+    transform: translateX(var(--portrait-entry));
+    transition: opacity 650ms ease-out, transform 750ms ease-out;
+  }
+  .nux-team-card.team-entered::before {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  .nux-team-card.team-reveal h3 > span { visibility: hidden; }
+  .nux-team-card.team-entered h3 > span {
+    animation: team-letter 1ms steps(1, end) calc(280ms + var(--letter-delay)) forwards;
+  }
+}
+@keyframes team-letter { to { visibility: visible; } }
